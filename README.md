@@ -1,28 +1,36 @@
 <div align="center">
-  <h1 alig="center">Hello! 👋</h1>
+  <h1 align="center">Hello! 👋</h1>
   <h4 align="center">
     I'm <strong>Abdelkrim</strong>, <br><br>
-    a Full Stack Web Developer and QA Engineer with a strong passion for technology and problem-solving. I love working with computers and being a part of building things that make a difference.<br>
-    
+    a functional tester focused on test automation (Playwright, Selenium). I also build my own full-stack, AI and data projects, and I love being a part of building things that make a difference.<br>
   </h4>
 </div>
 <div align="center">
   <a href="#">
     <img src="https://github.com/AbdelkrimElAyachi/AbdelkrimElAyachi/blob/output/ocean.gif" />
   </a>
-</div
+</div>
 
 ---
 
 ## 🔭 **Currently Working As**
-- **Functional / Automated tester**: I specialize in ensuring software quality through manual and automated testing. My tools of choice include **Selenium** and **Playwright**.
+- **Functional Tester & Test Automation at Involys** (since June 2024), on **Vectis**, an ERP for the Moroccan public sector (budget, procurement, public contracts, accounting, inventory):
+  - built the Stock module's **Playwright + TypeScript** suite from scratch (~180 tests, Page Object Model, ~20 min on 3 parallel workers);
+  - **Selenium WebDriver** tests for newer modules such as IAM;
+  - stabilising and extending the legacy **Selenium IDE** suites (selenese-runner) for CI;
+  - SQL checks on Oracle and SQL Server, defects and pull requests in Azure DevOps.
+
+---
+## 🚀 **Featured Projects**
+- **[Cyber Copilot](https://github.com/AbdelkrimElAyachi/Cyber-copilot)**: AI-assisted security investigation platform on Wazuh. An agent with tool calling (OpenSearch, MySQL) investigates alerts until it reaches a verdict, with hard limits on steps and tokens and a full audit trail. Python, FastAPI, Vue 3, any OpenAI-compatible API or a local Ollama model.
+- **[MoroccoGeo](https://github.com/AbdelkrimElAyachi/MoroccoGeo)** ([live dashboard](https://abdelkrimelayachi.github.io/MoroccoGeo/)): drought and water security observatory for Morocco's 75 provinces since 1981, built on the Microsoft BI stack (SSIS, SQL Server, SSAS, Power BI) from open satellite and official data. Team project of 2, ISGA.
 
 ---
 ## 📫 **How to Reach Me**
-- **Email**: [elayachi2022karim@gmail.com]  
-- **LinkedIn**: [https://www.linkedin.com/in/abdelkrimdevelopper/]  
-- **Twitter**: [https://x.com/KarimCLover1]  
-- **Portfolio**: [Currently in developpement]  
+- **Email**: [abdelkrimelayachiwork@gmail.com](mailto:abdelkrimelayachiwork@gmail.com)
+- **LinkedIn**: [linkedin.com/in/abdelkrimdevelopper](https://www.linkedin.com/in/abdelkrimdevelopper/)
+- **Portfolio**: [abdelkrimelayachi.com](https://www.abdelkrimelayachi.com/)
+- **Twitter**: [x.com/KarimCLover1](https://x.com/KarimCLover1)
 
 ---
 ## 📊 **GitHub Stats**
@@ -30,16 +38,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=AbdelkrimElAyachi&show_icons=true&theme=radical" />
 </div>
 
-
-## 👩‍💻 Most Used langauges
+## 👩‍💻 Most Used Languages
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelkrimElAyachi&layout=compact&theme=radical" />
 </div>
-
-
----
-## 🚀 **Projects**
-Here are some my personal projects I’ve worked on:
-- **[FingerWorkout](https://github.com/AbdelkrimElAyachi/FingerWorkout)**: An interactive website to test your typing skill and compete with others.
-- **[YT Downloader](https://github.com/AbdelkrimElAyachi/YT-Downloader)**: A gui/cli tool to download videos/audios from youtube with the highest quality possible.
-
