@@ -14,16 +14,20 @@
 ---
 
 ## 🔭 **Currently Working As**
-- **Functional Tester & Test Automation at Involys** (since June 2024), on **Vectis**, an ERP for the Moroccan public sector (budget, procurement, public contracts, accounting, inventory):
-  - built the Stock module's **Playwright + TypeScript** suite from scratch (~180 tests, Page Object Model, ~20 min on 3 parallel workers);
-  - **Selenium WebDriver** tests for newer modules such as IAM;
-  - stabilising and extending the legacy **Selenium IDE** suites (selenese-runner) for CI;
-  - SQL checks on Oracle and SQL Server, defects and pull requests in Azure DevOps.
+- **Functional Tester & Test Automation at Involys** (since June 2024), on ERP software for the Moroccan public sector and real estate:
+  - **Vectis** (public-sector ERP): regression suite for the new version, older Selenium IDE suites made reliable;
+  - **Stock** (new Vectis modules): **Playwright + TypeScript** suite built from scratch, migration scripts, performance testing;
+  - **IAM** (real-estate management, built on Praxis): **Selenium WebDriver** suite built from scratch, performance testing;
+  - **Dyam** (project for Dyar Al Madina, built on Praxis): manual and automated testing;
+  - **Praxis** (base of IAM and Dyam): older Selenium WebDriver suites made reliable;
+  - API tests with Postman, runs in Jenkins, defects and pull requests in Azure DevOps, functional and test documentation.
+- **Before that:** WordPress web developer (internship) at ALBRI WEB, July to September 2023.
 
 ---
 ## 🚀 **Featured Projects**
 - **[Cyber Copilot](https://github.com/AbdelkrimElAyachi/Cyber-copilot)**: AI-assisted security investigation platform on Wazuh. An agent with tool calling (OpenSearch, MySQL) investigates alerts until it reaches a verdict, with hard limits on steps and tokens and a full audit trail. Python, FastAPI, Vue 3, any OpenAI-compatible API or a local Ollama model.
 - **[MoroccoGeo](https://github.com/AbdelkrimElAyachi/MoroccoGeo)** ([live dashboard](https://abdelkrimelayachi.github.io/MoroccoGeo/)): drought and water security observatory for Morocco's 75 provinces since 1981, built on the Microsoft BI stack (SSIS, SQL Server, SSAS, Power BI) from open satellite and official data. Team project of 2, ISGA.
+- **[Robust Matrix Factorization](https://github.com/AbdelkrimElAyachi/robust-mf-huber)**: research project on recommendation systems that hold up better when some ratings are wrong. With 20% noisy ratings (MovieLens 1M), a Huber loss cuts the drop in ranking quality from 26% to 10%, though simple methods still rank better overall. Python, NumPy, pytest, Streamlit. Team project of 2, ISGA.
 
 ---
 ## 📫 **How to Reach Me**
